@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2a9db5;
+  --color-primary-light: #5abdd5;
+  --color-primary-bg: #f8fdff;
+  --color-primary-card: #f0f8fa;
+  /* Tambahin yang lain kalau perlu */
+}
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #ffffff;
+  color: #222;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
+
